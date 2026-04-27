@@ -176,14 +176,8 @@ exclude = [
   "tests/protos",
 ]
 
-# [tool.uv.sources]
-# mlflow = { path = ".mlflow.repo", editable = true }
-
 # [project.optional-dependencies]
 # dev = ["build", "ziglang", "pytest"]
 
-[tool.uv]
-dev-dependencies = ["pytest>=8.0.0", "ziglang>0.12", "pip>=24.2"]
-
-[tool.uv.sources]
-mlflow = { path = ".mlflow.repo", editable = true }
+[dependency-groups]
+dev = ["pytest>=8.0.0", "ziglang>0.12", "pip>=24.2"]
